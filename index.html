@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - WearGen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #00d2ff;
+            --secondary-color: #3a7bd5;
+            --bg-dark: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent-gradient: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(0, 210, 255, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(58, 123, 213, 0.15) 0%, transparent 40%);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: block;
+            width: 8px;
+            height: 24px;
+            background: var(--accent-gradient);
+            border-radius: 4px;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+        }
+
+        .highlight {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        .contact-box {
+            background: rgba(0, 210, 255, 0.1);
+            border: 1px dashed var(--primary-color);
+            padding: 2rem;
+            border-radius: 16px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .email-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .email-link:hover {
+            color: var(--secondary-color);
+            text-shadow: 0 0 15px rgba(0, 210, 255, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .card { padding: 1.5rem; }
+            .container { padding: 2rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Terms & Conditions</h1>
+            <p class="last-updated">Last Updated: April 27, 2026</p>
+        </header>
+
+        <div class="card">
+            <section>
+                <h2>Agreement to Terms</h2>
+                <p>By downloading, installing, or using <span class="highlight">WearGen</span>, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use the application.</p>
+            </section>
+
+            <section>
+                <h2>Use of Services</h2>
+                <p>WearGen provides AI-powered image editing tools, including background removal and image expansion. You are granted a non-exclusive, non-transferable, revocable license to use the app for personal or commercial creative purposes, subject to these terms.</p>
+            </section>
+
+            <section>
+                <h2>User Content & Copyright</h2>
+                <p>You retain all ownership rights to the images you upload. However, by using our processing features:</p>
+                <ul>
+                    <li>You grant us a temporary license to process your images through our AI servers.</li>
+                    <li>You represent that you have the legal right to edit and modify the images you upload.</li>
+                    <li>We do not claim ownership of your edited results.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Prohibited Activities</h2>
+                <p>You agree NOT to use the app for:</p>
+                <ul>
+                    <li>Creating or distributing explicit, harmful, or illegal content.</li>
+                    <li>Infringing upon the intellectual property rights of others.</li>
+                    <li>Attempting to decompile, reverse engineer, or exploit the app's software.</li>
+                    <li>Generating deceptive content (e.g., malicious deepfakes).</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>AI Processing Disclaimer</h2>
+                <p>Our AI tools are designed to provide high-quality results, but <span class="highlight">accuracy is not guaranteed</span>. Results may vary based on image quality, lighting, and complexity. The service is provided on an "as-is" and "as-available" basis.</p>
+            </section>
+
+            <section>
+                <h2>Subscription & In-App Purchases</h2>
+                <p>Certain features may require a subscription or tokens. All payments are processed through the Google Play Store. Refund requests must be handled according to the store's policies.</p>
+            </section>
+
+            <section>
+                <h2>Limitation of Liability</h2>
+                <p>To the maximum extent permitted by law, WearGen Studio shall not be liable for any indirect, incidental, or consequential damages resulting from your use or inability to use the application.</p>
+            </section>
+
+            <section>
+                <h2>Contact Us</h2>
+                <p>If you have any questions regarding these Terms & Conditions, please reach out to us:</p>
+                <div class="contact-box">
+                    <a href="mailto:pinkvillapro@gmail.com" class="email-link">pinkvillapro@gmail.com</a>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            &copy; 2026 WearGen Studio. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
